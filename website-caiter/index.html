@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Caiter Style — цифровые решения для бизнеса</title>
+		<meta
+			name="description"
+			content="Современный лендинг по мотивам caiter.ru: услуги, кейсы и форма заявки."
+		/>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="./styles.css" />
+	</head>
+	<body>
+		<header class="header">
+			<div class="container nav-wrap">
+				<a class="logo" href="#top">Caiter<span>Style</span></a>
+				<nav>
+					<a href="#services">Услуги</a>
+					<a href="#cases">Кейсы</a>
+					<a href="#contact">Контакты</a>
+				</nav>
+				<button class="btn ghost" data-scroll="#contact">Обсудить проект</button>
+			</div>
+		</header>
+
+		<main id="top">
+			<section class="hero container">
+				<p class="tag">Digital Agency</p>
+				<h1>Создаём сайты и digital-продукты, которые продают</h1>
+				<p class="lead">
+					Проектируем понятные интерфейсы, запускаем маркетинг и выстраиваем
+					воронки, чтобы ваш бизнес рос быстрее.
+				</p>
+				<div class="hero-actions">
+					<button class="btn" data-scroll="#contact">Получить консультацию</button>
+					<button class="btn ghost" data-scroll="#cases">Смотреть кейсы</button>
+				</div>
+				<ul class="hero-stats">
+					<li><strong>120+</strong><span>запущенных проектов</span></li>
+					<li><strong>7 лет</strong><span>опыта команды</span></li>
+					<li><strong>95%</strong><span>клиентов по рекомендации</span></li>
+				</ul>
+			</section>
+
+			<section class="section container" id="services">
+				<div class="section-head">
+					<h2>Что мы делаем</h2>
+					<p>
+						Берём на себя полный цикл: от идеи и дизайна до запуска, аналитики и
+						масштабирования.
+					</p>
+				</div>
+				<div class="cards">
+					<article class="card">
+						<h3>Сайты под ключ</h3>
+						<p>
+							Лендинги, корпоративные сайты и e-commerce с продуманной структурой.
+						</p>
+					</article>
+					<article class="card">
+						<h3>UI/UX дизайн</h3>
+						<p>
+							Прототипы, дизайн-системы и интерфейсы, которые повышают конверсию.
+						</p>
+					</article>
+					<article class="card">
+						<h3>Продвижение</h3>
+						<p>
+							SEO, контекст и performance-маркетинг с прозрачной аналитикой.
+						</p>
+					</article>
+				</div>
+			</section>
+
+			<section class="section container" id="cases">
+				<div class="section-head">
+					<h2>Избранные кейсы</h2>
+				</div>
+				<div class="projects">
+					<article>
+						<p class="project-type">B2B / SaaS</p>
+						<h3>Платформа автоматизации продаж</h3>
+						<p>Рост заявок на 62% за 3 месяца после релиза.</p>
+					</article>
+					<article>
+						<p class="project-type">E-commerce</p>
+						<h3>Интернет-магазин косметики</h3>
+						<p>Увеличили средний чек на 28% через UX-редизайн.</p>
+					</article>
+					<article>
+						<p class="project-type">Education</p>
+						<h3>Онлайн-школа по аналитике</h3>
+						<p>Снизили стоимость лида на 34% с помощью новой воронки.</p>
+					</article>
+				</div>
+			</section>
+
+			<section class="section container contact" id="contact">
+				<div>
+					<h2>Давайте обсудим ваш проект</h2>
+					<p>
+						Оставьте контакты, и мы вернёмся с предложением и оценкой в течение
+						одного рабочего дня.
+					</p>
+				</div>
+				<form id="lead-form" class="contact-form">
+					<label>
+						Имя
+						<input type="text" name="name" required />
+					</label>
+					<label>
+						Телефон
+						<input type="tel" name="phone" required />
+					</label>
+					<label>
+						Кратко о задаче
+						<textarea name="task" rows="4"></textarea>
+					</label>
+					<button class="btn" type="submit">Отправить заявку</button>
+					<p id="form-msg" class="form-msg" aria-live="polite"></p>
+				</form>
+			</section>
+		</main>
+
+		<footer class="footer container">
+			<p>© 2026 CaiterStyle. Все права защищены.</p>
+		</footer>
+
+		<script src="./script.js"></script>
+	</body>
+</html>
